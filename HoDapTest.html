@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bo Dap Island</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f4f4f4;
+}
+
+/* HEADER */
+
+header{
+background:#1e3a5f;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* MENU */
+
+nav{
+display:flex;
+justify-content:center;
+background:#ff9800;
+flex-wrap:wrap;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav a{
+color:white;
+padding:15px 20px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+background:#e68900;
+}
+
+.banner{
+position:relative;
+height:90vh;
+overflow:hidden;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.banner-video{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+z-index:-1;
+}
+
+.banner-content{
+text-shadow:0 0 10px black;
+}
+
+.banner-content h1{
+font-size:50px;
+}
+
+.banner-content p{
+margin-top:10px;
+font-size:20px;
+}
+
+.banner-btn{
+display:inline-block;
+margin-top:60px;
+padding:12px 25px;
+background:#ff9800;
+color:white;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* BANNER */
+
+
+
+/* CARDS */
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:320px;
+object-fit:cover;
+border-radius:10px 10px 0 0;
+}
+
+.card-content{
+padding:15px;
+text-align:center;
+}
+
+.price{
+color:red;
+font-weight:bold;
+margin-top:10px;
+}
+
+/* FOOD MENU */
+
+.food-scroll{
+display:flex;
+overflow-x:auto;
+gap:15px;
+padding-bottom:10px;
+}
+
+.food-scroll::-webkit-scrollbar{
+display:none;
+}
+
+.food-item{
+min-width:320px;
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.food-item img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.food-content{
+padding:10px;
+text-align:center;
+}
+
+.food-price{
+color:red;
+font-weight:bold;
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+}
+
+/* CONTACT */
+
+.contact{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+/* CHAT BUTTONS */
+
+.zalo-chat{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#00c300;
+color:white;
+padding:12px 18px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.messenger-chat{
+position:fixed;
+bottom:70px;
+right:20px;
+background:#006AFF;
+color:white;
+padding:12px 18px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* FOOTER */
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+.banner h1{
+font-size:32px;
+}
+
+.banner{
+height:60vh;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Bo Dap Island</h1>
+<p>Thiên nhiên – Trải nghiệm – Giải trí</p>
+</header>
+
+<nav>
+<a href="#gioithieu">Giới thiệu</a>
+<a href="#dichvu">Trò chơi</a>
+<a href="#menu">Đồ ăn</a>
+<a href="#gallery">Hình ảnh</a>
+<a href="#lienhe">Liên hệ</a>
+</nav>
+
+<div class="banner">
+
+<video autoplay muted loop playsinline class="banner-video">
+<source src="video-flycam.mp4.MP4" type="video/mp4">
+</video>
+
+<div class="banner-content">
+<h1>Bo Dap Island</h1>
+<p>Thiên nhiên – Trải nghiệm – Giải trí</p>
+<a href="#dichvu" class="banner-btn">Khám phá ngay</a>
+</div>
+
+</div>
+
+<div class="container" id="gioithieu">
+
+<h2>Giới thiệu</h2>
+
+<p>
+Bo Dap Island là điểm đến lý tưởng để nghỉ dưỡng và vui chơi.
+Tại đây bạn có thể trải nghiệm Jetski, Dù Bay, Phao Chuối, SoFa Bay, chèo sup,
+Đi bộ dưới đáy biển và nhiều hoạt động biển hấp dẫn.
+</p>
+
+</div>
+
+<div class="container" id="dichvu">
+
+<h2>Trò chơi & dịch vụ</h2>
+
+<div class="services">
+
+<div class="card">
+<img src="https://www.hawaiitours.com/wp-content/uploads/2019/01/jetski-jet-ski-adventure-product-image.jpg">
+<div class="card-content">
+<h3>Jetski</h3>
+<p class="price">600.000đ / 10 phút</p>
+<p class="price">1.000.000đ / 20 phút</p>
+<p class="price">1.500.000đ / 30 phút</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://tourduluon.vn/wp-content/uploads/2024/02/cano-keo-du-bay-da-nang-1.jpg">
+<div class="card-content">
+<h3>Dù Bay</h3>
+<p class="price">800.000đ / 1 người</p>
+<p class="price">1.300.000đ / 2 người</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://halongcruisecenter.com/pic/News/images/ha-long/phao-chuoi(1).jpg">
+<div class="card-content">
+<h3>Phao Chuối</h3>
+<p class="price">800.000đ / 5 người</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://edge.disstg.commercecloud.salesforce.com/dw/image/v2/BCJK_STG/on/demandware.static/-/Sites-global-master-catalog/default/dw7cbc0c5a/images/large/356459_2.jpg?sw=800&sh=800">
+<div class="card-content">
+<h3>SoFa Bay</h3>
+<p class="price">800.000đ / 3 người</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://tokyocamera.vn/wp-content/uploads/2021/11/DJI-Mavic-3-Cine-DroneDJ-Featured-Image-1400x700.jpeg">
+<div class="card-content">
+<h3>Quay Video </h3>
+<p class="price">300.000đ / 1 lượt</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://newlifetravel.vn/wp-content/uploads/2025/08/di-bo-duoi-day-bien-sea-walking.jpg">
+<div class="card-content">
+<h3>Đi Bộ Dưới Đáy Biển </h3>
+<p class="price">600.000đ / 1 người</p>
+<p class="price">200.000đ / 1 clip</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://armyhaus.com/wp-content/uploads/2020/12/kinh-nghi%E1%BB%87m-cheo-thuy%E1%BB%81n-sup-02.jpg">
+<div class="card-content">
+<h3>Chèo Sup </h3>
+<p class="price">150.000đ / 1 cái ( không giới hạn thời gian )</p>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<div class="container" id="menu">
+
+<h2>Menu Đồ Ăn</h2>
+
+<div class="food-scroll">
+
+<div class="food-item">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRv6Fptk3oRZVZyeaWTJBHk5fCndUjFSb4xrw&s">
+<div class="food-content">
+<h3>Hải sản nướng</h3>
+<p class="food-price">150.000đ</p>
+</div>
+</div>
+
+<div class="food-item">
+<img src="https://scontent-hkg4-1.xx.fbcdn.net/v/t1.15752-9/644579210_2383445752065843_7360816726542899589_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=110&ccb=1-7&_nc_sid=0024fc&_nc_eui2=AeGV9VQxqDhgmqACWRMoJ8b4OinYZXjerJE6KdhleN6skf6tnXRE-lDL0b5bUZ4F5VrgAvB2oKhx3kDkGzxG50Kk&_nc_ohc=Grs-VIRXIZEQ7kNvwHd_Wj3&_nc_oc=Adm-TYWhan5SPp1g_nkHTdeeHWac3aLTs7VNhzVZXWp0wgIjbzcxJ_bFzC5RTbAZ6YRSyuMZrb5clzrZDAXRn4ex&_nc_ad=z-m&_nc_cid=1573&_nc_zt=23&_nc_ht=scontent-hkg4-1.xx&_nc_ss=8&oh=03_Q7cD4wG6TnpbbpaKk0HVpXFnvVp3PMKhQODEqkYYLW-u5qmoiA&oe=69D76CE1">
+<div class="food-content">
+<h3>Cơm chiên hải sản</h3>
+<p class="food-price">80.000đ</p>
+</div>
+</div>
+
+<div class="food-item">
+<img src="https://scontent-hkg1-2.xx.fbcdn.net/v/t1.15752-9/645662834_813148191822285_6857628172871614619_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=107&ccb=1-7&_nc_sid=0024fc&_nc_eui2=AeEl6Hc1EyU5eIQbbEu_2i-Yvjk0me7NmSS-OTSZ7s2ZJHUhPcNR4-AHwtsCE2aI26Ijs8ZEqYByQUSQF1yA_ZM9&_nc_ohc=pJgHDsDuk6UQ7kNvwGpkfCB&_nc_oc=Adk7J8LpoyN7jaD7FFYROEgM0vEI_Ogo7IXFuQIgo4jPMg4kjU-1E-Yk5gXjQJrIz-7BQoshPfeAE1S4o4Yf48zT&_nc_ad=z-m&_nc_cid=1573&_nc_zt=23&_nc_ht=scontent-hkg1-2.xx&_nc_ss=8&oh=03_Q7cD4wGu2UCJBVPUYIpWTOIC9_UYNwKs-5VyEV8S2H1dEyXQ2w&oe=69D76300">
+<div class="food-content">
+<h3>Mì xào hải sản</h3>
+<p class="food-price">90.000đ</p>
+</div>
+</div>
+
+<div class="food-item">
+<img src="https://scontent-hkg1-2.xx.fbcdn.net/v/t1.15752-9/645662834_813148191822285_6857628172871614619_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=107&ccb=1-7&_nc_sid=0024fc&_nc_eui2=AeEl6Hc1EyU5eIQbbEu_2i-Yvjk0me7NmSS-OTSZ7s2ZJHUhPcNR4-AHwtsCE2aI26Ijs8ZEqYByQUSQF1yA_ZM9&_nc_ohc=pJgHDsDuk6UQ7kNvwGpkfCB&_nc_oc=Adk7J8LpoyN7jaD7FFYROEgM0vEI_Ogo7IXFuQIgo4jPMg4kjU-1E-Yk5gXjQJrIz-7BQoshPfeAE1S4o4Yf48zT&_nc_ad=z-m&_nc_cid=1573&_nc_zt=23&_nc_ht=scontent-hkg1-2.xx&_nc_ss=8&oh=03_Q7cD4wGu2UCJBVPUYIpWTOIC9_UYNwKs-5VyEV8S2H1dEyXQ2w&oe=69D76300">
+<div class="food-content">
+<h3>Mì xào hải sản</h3>
+<p class="food-price">90.000đ</p>
+</div>
+</div>
+
+<div class="food-item">
+<img src="https://scontent-hkg1-2.xx.fbcdn.net/v/t1.15752-9/645662834_813148191822285_6857628172871614619_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=107&ccb=1-7&_nc_sid=0024fc&_nc_eui2=AeEl6Hc1EyU5eIQbbEu_2i-Yvjk0me7NmSS-OTSZ7s2ZJHUhPcNR4-AHwtsCE2aI26Ijs8ZEqYByQUSQF1yA_ZM9&_nc_ohc=pJgHDsDuk6UQ7kNvwGpkfCB&_nc_oc=Adk7J8LpoyN7jaD7FFYROEgM0vEI_Ogo7IXFuQIgo4jPMg4kjU-1E-Yk5gXjQJrIz-7BQoshPfeAE1S4o4Yf48zT&_nc_ad=z-m&_nc_cid=1573&_nc_zt=23&_nc_ht=scontent-hkg1-2.xx&_nc_ss=8&oh=03_Q7cD4wGu2UCJBVPUYIpWTOIC9_UYNwKs-5VyEV8S2H1dEyXQ2w&oe=69D76300">
+<div class="food-content">
+<h3>Mì xào hải sản</h3>
+<p class="food-price">90.000đ</p>
+</div>
+</div>
+
+<div class="food-item">
+<img src="https://scontent-hkg1-2.xx.fbcdn.net/v/t1.15752-9/645662834_813148191822285_6857628172871614619_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=107&ccb=1-7&_nc_sid=0024fc&_nc_eui2=AeEl6Hc1EyU5eIQbbEu_2i-Yvjk0me7NmSS-OTSZ7s2ZJHUhPcNR4-AHwtsCE2aI26Ijs8ZEqYByQUSQF1yA_ZM9&_nc_ohc=pJgHDsDuk6UQ7kNvwGpkfCB&_nc_oc=Adk7J8LpoyN7jaD7FFYROEgM0vEI_Ogo7IXFuQIgo4jPMg4kjU-1E-Yk5gXjQJrIz-7BQoshPfeAE1S4o4Yf48zT&_nc_ad=z-m&_nc_cid=1573&_nc_zt=23&_nc_ht=scontent-hkg1-2.xx&_nc_ss=8&oh=03_Q7cD4wGu2UCJBVPUYIpWTOIC9_UYNwKs-5VyEV8S2H1dEyXQ2w&oe=69D76300">
+<div class="food-content">
+<h3>Mì xào hải sản</h3>
+<p class="food-price">90.000đ</p>
+</div>
+</div>
+
+<div class="food-item">
+<img src="https://scontent-hkg1-2.xx.fbcdn.net/v/t1.15752-9/645662834_813148191822285_6857628172871614619_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=107&ccb=1-7&_nc_sid=0024fc&_nc_eui2=AeEl6Hc1EyU5eIQbbEu_2i-Yvjk0me7NmSS-OTSZ7s2ZJHUhPcNR4-AHwtsCE2aI26Ijs8ZEqYByQUSQF1yA_ZM9&_nc_ohc=pJgHDsDuk6UQ7kNvwGpkfCB&_nc_oc=Adk7J8LpoyN7jaD7FFYROEgM0vEI_Ogo7IXFuQIgo4jPMg4kjU-1E-Yk5gXjQJrIz-7BQoshPfeAE1S4o4Yf48zT&_nc_ad=z-m&_nc_cid=1573&_nc_zt=23&_nc_ht=scontent-hkg1-2.xx&_nc_ss=8&oh=03_Q7cD4wGu2UCJBVPUYIpWTOIC9_UYNwKs-5VyEV8S2H1dEyXQ2w&oe=69D76300">
+<div class="food-content">
+<h3>Mì xào hải sản</h3>
+<p class="food-price">90.000đ</p>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<div class="container" id="gallery">
+
+<h2>Hình ảnh Bo Dap Island</h2>
+
+<div class="gallery">
+<img src="https://scontent-hkg1-2.xx.fbcdn.net/v/t1.15752-9/643792834_1249313440518038_7123835148141777618_n.jpg?stp=dst-jpg_s480x480_tt6&_nc_cat=104&ccb=1-7&_nc_sid=0024fc&_nc_eui2=AeE4Gg_LaNAtchG3g4ygfCzBgkVu7uUm6H2CRW7u5SbofcOb61j4jF7e78KOiRQ9X9K3G9WEAr6djYj9hmOoLwtA&_nc_ohc=_-1WBmxoeuoQ7kNvwEPxTKj&_nc_oc=AdmOiOIHgs8heUIG-cdCGyJ3pebXRkY85gxDmFgJKigbSZ8_txiOGGExFV2SViXKSThbO9gmLZEkVDa4eCXL1HCm&_nc_zt=23&_nc_ht=scontent-hkg1-2.xx&_nc_ss=8&oh=03_Q7cD4wFi3OQsjj1N3fZ4nJXtwuuANnzNA8mspzIUx0C5wB2sfA&oe=69D7658C">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e">
+</div>
+
+</div>
+
+<div class="container" id="lienhe">
+
+<h2>Liên hệ</h2>
+
+<div class="contact">
+<p>📍 Địa chỉ: Bo Dap Island, Nam Du</p>
+<p>📞 0961999972 - 0337672556</p>
+<p>📧 bodapisland@gmail.com</p>
+</div>
+
+</div>
+
+<a href="https://zalo.me/0337672556" class="zalo-chat">Chat Zalo</a>
+<a href="https://web.facebook.com/profile.php?id=100093549862123&locale=vi_VN" class="messenger-chat">Messenger</a>
+
+<footer>
+<p>© 2026 Bo Dap Island</p>
+</footer>
+
+</body>
+</html>
